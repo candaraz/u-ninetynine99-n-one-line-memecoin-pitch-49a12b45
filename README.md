@@ -7,10 +7,10 @@ Invent a memecoin that does not exist and sell it in a single funny sentence.
 
 ## Entry
 
-**FRIDGE** — backed 1:1 by the leftovers in your fridge, with holders voting on
-whether the mystery container is still food.
+**GYMJAN** — backed by every New Year's resolution, with a whitepaper that is
+a gym membership expiring on January 15th.
 
 ## Run
 
-`main.py` writes the one-sentence pitch to `/output/entry.txt` (118 characters,
+`main.py` writes the one-sentence pitch to `/output/entry.txt` (117 characters,
 deterministic, no input, no network).
